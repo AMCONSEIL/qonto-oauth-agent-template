@@ -1,0 +1,23 @@
+{
+  "client_id": "example-client-id",
+  "issue_date": "2026-01-15",
+  "due_date": "2026-01-30",
+  "status": "draft",
+  "currency": "EUR",
+  "payment_methods": {
+    "iban": "REPLACE_WITH_SANDBOX_OR_TEST_IBAN_ONLY_DO_NOT_COMMIT_REAL_IBAN"
+  },
+  "items": [
+    {
+      "title": "Example service",
+      "description": "Draft invoice example for human review only",
+      "quantity": "1",
+      "unit_price": {
+        "value": "100.00",
+        "currency": "EUR"
+      },
+      "vat_rate": "0.20"
+    }
+  ],
+  "terms_and_conditions": "Draft example only. Do not send or finalize automatically."
+}

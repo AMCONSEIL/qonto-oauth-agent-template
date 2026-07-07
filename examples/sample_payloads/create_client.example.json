@@ -1,0 +1,12 @@
+{
+  "kind": "company",
+  "name": "Example Test Customer",
+  "currency": "EUR",
+  "locale": "en",
+  "billing_address": {
+    "street_address": "1 Example Street",
+    "city": "Example City",
+    "zip_code": "00000",
+    "country_code": "FR"
+  }
+}

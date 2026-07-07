@@ -1,0 +1,41 @@
+# Local secrets and OAuth material
+.env
+*.env
+client.env
+tokens.json
+state.json
+*token*
+*secret*
+*credential*
+*cookie*
+
+# Runtime data and local vaults
+vault/
+logs/
+sessions/
+.cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+# Private key material
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Raw exports / captures / archives
+exports/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.7z
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.pdf
+.DS_Store
